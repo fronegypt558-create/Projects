@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+    @apply bg-[#f1f1f1] dark:bg-base-100
+}
+.active {
+    @apply bg-[#000] text-white dark:bg-sky-700
+}
+.btn-info, .btn-fg {
+    --btn-color: oklch(68.5% 0.169 237.323) !important;
+}
+.radio-info {
+    --input-color: oklch(68.5% 0.169 237.323) !important;
+}
+
+.loader {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    border: 10px solid;
+    border-color: rgba(255, 255, 255, 0.15) rgba(255, 255, 255, 0.25) rgba(255, 255, 255, 0.35) rgba(255, 255, 255, 0.5);
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
